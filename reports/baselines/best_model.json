@@ -1,0 +1,11 @@
+{
+    "experiment": "speaker_independent",
+    "selection_metric": "validation_macro_f1",
+    "best_model": "svm",
+    "best_validation_macro_f1": 0.42639408374043913,
+    "random_state": 42,
+    "feature_dimension": 240,
+    "training_samples": 960,
+    "validation_samples": 240,
+    "test_set_used": false
+}

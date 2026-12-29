@@ -3,3 +3,4 @@ tqdm
 pandas
 soundfile
 dvc
+scikit-learn

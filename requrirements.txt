@@ -4,3 +4,6 @@ pandas
 soundfile
 dvc
 scikit-learn
+librosa
+numpy
+scipy

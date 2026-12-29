@@ -62,7 +62,7 @@ def parse_filename(path: Path, project_root: Path) -> dict:
         "speaker_gender": gender,
         "split": assign_split(actor_id),
         "sample_rate": audio_info.samplerate,
-        "channles": audio_info.channels,
+        "channels": audio_info.channels,
         "duration_seconds": audio_info.duration,
     }
 
